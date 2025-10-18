@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Page One - Flask Site{% endblock %}
+
+{% block content %}
+  <h1>Page One</h1>
+  <p>This is Page One.</p>
+
+  <div class="button-row">
+    <a class="cta" href="{{ url_for('home') }}">Back to Home</a>
+    <a class="cta" href="{{ url_for('page_two') }}">Go to Page Two</a>
+  </div>
+{% endblock %}
